@@ -1,3 +1,120 @@
 {
- "desc": "Young man with messy dark burgundy-red mullet hair, black rectangular sunglasses hiding his eyes, a small golden jeweled crown on his head, a black-and-white varsity souvenir jacket (silver sleeves) embroidered with a white dragon and red clouds, black t-shirt, gold chain necklace with a name plate, black cargo pants with chains"
+ "desc": "Young man with messy dark burgundy-red mullet hair, black rectangular sunglasses hiding his eyes, a small golden jeweled crown, black-and-white varsity souvenir jacket with white dragon embroidery",
+ "name": "장배른",
+ "id": "jangbaerun",
+ "stage": 1,
+ "normalize": {
+  "scale": 0.6974679853295134,
+  "up": 4.0,
+  "eyes_src": [
+   510.0,
+   250.0,
+   600.0,
+   250.0
+  ]
+ },
+ "rig": {
+  "eyes": [
+   {
+    "xs": [
+     585,
+     600,
+     615,
+     630,
+     645,
+     660,
+     675,
+     690,
+     697
+    ],
+    "top": [
+     498,
+     498,
+     498,
+     498,
+     498,
+     498,
+     498,
+     498,
+     498
+    ],
+    "low": [
+     502,
+     502,
+     502,
+     502,
+     502,
+     502,
+     502,
+     502,
+     502
+    ],
+    "closed": [
+     500,
+     500,
+     500,
+     500,
+     500,
+     500,
+     500,
+     500,
+     500
+    ]
+   },
+   {
+    "xs": [
+     795,
+     808,
+     822,
+     836,
+     850,
+     864,
+     878,
+     892,
+     905
+    ],
+    "top": [
+     495,
+     495,
+     495,
+     495,
+     495,
+     495,
+     495,
+     495,
+     495
+    ],
+    "low": [
+     499,
+     499,
+     499,
+     499,
+     499,
+     499,
+     499,
+     499,
+     499
+    ],
+    "closed": [
+     497,
+     497,
+     497,
+     497,
+     497,
+     497,
+     497,
+     497,
+     497
+    ]
+   }
+  ],
+  "mouth": {
+   "cx": 743,
+   "cy": 618,
+   "hw": 48
+  },
+  "hairParts": [],
+  "swing": []
+ },
+ "measured": []
 }
