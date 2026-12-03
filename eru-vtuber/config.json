@@ -2,14 +2,14 @@
  "desc": "a chubby cream-colored puppy with big floppy ears, two green-and-yellow sprout leaves on top of the head, small pink nose, rosy pink cheeks and a light muzzle, round black eyes, wearing a green jacket with a white frilled collar, a big green bow with a gold button, yellow corset lacing and gray suspenders",
  "name": "에루",
  "id": "eru",
- "stage": 4,
+ "stage": 1,
  "normalize": {
-  "scale": 0.40498141083649164,
+  "scale": 0.4023853761516423,
   "up": 4.0,
   "eyes_src": [
-   368.0,
+   369.0,
    403.0,
-   523.0,
+   525.0,
    403.0
   ]
  },
@@ -50,15 +50,15 @@
      510
     ],
     "closed": [
-     527,
+     515,
+     521,
+     525,
+     526,
      526,
      525,
-     523,
-     521,
-     519,
-     515,
-     511,
-     507
+     522,
+     516,
+     506
     ]
    },
    {
@@ -96,15 +96,15 @@
      519
     ],
     "closed": [
-     504,
      507,
-     512,
-     516,
-     519,
+     515,
      521,
-     523,
      525,
-     526
+     526,
+     526,
+     525,
+     521,
+     515
     ]
    }
   ],
@@ -117,13 +117,13 @@
    {
     "id": "sproutL",
     "piv": [
-     575,
-     212
+     588,
+     214
     ],
     "box": [
-     452,
-     40,
-     592,
+     488,
+     60,
+     616,
      218
     ],
     "r": [
@@ -140,13 +140,13 @@
    {
     "id": "sproutR",
     "piv": [
-     912,
-     212
+     902,
+     214
     ],
     "box": [
-     898,
-     40,
-     1038,
+     876,
+     60,
+     988,
      218
     ],
     "r": [
@@ -161,25 +161,10 @@
     "grav": 0.5
    }
   ],
-  "swing": [],
-  "iris": [
-   [
-    642.1,
-    499.2,
-    24.6,
-    29.2
-   ],
-   [
-    852.5,
-    499.2,
-    24.2,
-    29.2
-   ]
-  ]
+  "swing": []
  },
  "measured": [],
  "pinchName": "새싹 잎 집기",
- "missing_expressions": [],
  "poses": {
   "R": {
    "wave": {
