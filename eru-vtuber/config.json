@@ -1,0 +1,203 @@
+{
+ "desc": "a chubby cream-colored puppy with big floppy ears, two green-and-yellow sprout leaves on top of the head, small pink nose, rosy pink cheeks and a light muzzle, round black eyes, wearing a green jacket with a white frilled collar, a big green bow with a gold button, yellow corset lacing and gray suspenders",
+ "name": "에루",
+ "id": "eru",
+ "stage": 4,
+ "normalize": {
+  "scale": 0.40498141083649164,
+  "up": 4.0,
+  "eyes_src": [
+   368.0,
+   403.0,
+   523.0,
+   403.0
+  ]
+ },
+ "rig": {
+  "eyes": [
+   {
+    "xs": [
+     618,
+     624,
+     630,
+     636,
+     642,
+     648,
+     654,
+     660,
+     666
+    ],
+    "top": [
+     490,
+     480,
+     473,
+     470,
+     468,
+     467,
+     468,
+     470,
+     479
+    ],
+    "low": [
+     519,
+     525,
+     529,
+     530,
+     530,
+     529,
+     526,
+     520,
+     510
+    ],
+    "closed": [
+     527,
+     526,
+     525,
+     523,
+     521,
+     519,
+     515,
+     511,
+     507
+    ]
+   },
+   {
+    "xs": [
+     828,
+     834,
+     840,
+     846,
+     852,
+     858,
+     864,
+     870,
+     875
+    ],
+    "top": [
+     478,
+     471,
+     469,
+     467,
+     467,
+     469,
+     473,
+     479,
+     489
+    ],
+    "low": [
+     511,
+     519,
+     525,
+     529,
+     530,
+     530,
+     529,
+     525,
+     519
+    ],
+    "closed": [
+     504,
+     507,
+     512,
+     516,
+     519,
+     521,
+     523,
+     525,
+     526
+    ]
+   }
+  ],
+  "mouth": {
+   "cx": 749,
+   "cy": 612,
+   "hw": 64
+  },
+  "hairParts": [
+   {
+    "id": "sproutL",
+    "piv": [
+     575,
+     212
+    ],
+    "box": [
+     452,
+     40,
+     592,
+     218
+    ],
+    "r": [
+     15,
+     120
+    ],
+    "k": 26,
+    "d": 2.2,
+    "max": 8,
+    "phase": 1,
+    "drag": 0.16,
+    "grav": 0.5
+   },
+   {
+    "id": "sproutR",
+    "piv": [
+     912,
+     212
+    ],
+    "box": [
+     898,
+     40,
+     1038,
+     218
+    ],
+    "r": [
+     15,
+     120
+    ],
+    "k": 24,
+    "d": 2.2,
+    "max": 8,
+    "phase": 2.3,
+    "drag": 0.16,
+    "grav": 0.5
+   }
+  ],
+  "swing": [],
+  "iris": [
+   [
+    642.1,
+    499.2,
+    24.6,
+    29.2
+   ],
+   [
+    852.5,
+    499.2,
+    24.2,
+    29.2
+   ]
+  ]
+ },
+ "measured": [],
+ "pinchName": "새싹 잎 집기",
+ "missing_expressions": [],
+ "poses": {
+  "R": {
+   "wave": {
+    "piv": [
+     1195.0,
+     725.0
+    ],
+    "box": [
+     1095.0,
+     540.0,
+     1320.0,
+     735.0
+    ]
+   },
+   "heartTip": [
+    1180.0,
+    620.0
+   ]
+  }
+ }
+}
