@@ -2,7 +2,7 @@
  "desc": "Young man with messy dark burgundy-red mullet hair, black rectangular sunglasses hiding his eyes, a small golden jeweled crown, black-and-white varsity souvenir jacket with white dragon embroidery",
  "name": "장배른",
  "id": "jangbaerun",
- "stage": 1,
+ "stage": 2,
  "normalize": {
   "scale": 0.6974679853295134,
   "up": 4.0,
@@ -116,5 +116,6 @@
   "hairParts": [],
   "swing": []
  },
- "measured": []
+ "measured": [],
+ "missing_expressions": []
 }
