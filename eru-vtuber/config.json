@@ -2,7 +2,7 @@
  "desc": "a chubby cream-colored puppy with big floppy ears, two green-and-yellow sprout leaves on top of the head, small pink nose, rosy pink cheeks and a light muzzle, round black eyes, wearing a green jacket with a white frilled collar, a big green bow with a gold button, yellow corset lacing and gray suspenders",
  "name": "에루",
  "id": "eru",
- "stage": 2,
+ "stage": 4,
  "normalize": {
   "scale": 0.4023853761516423,
   "up": 4.0,
@@ -111,7 +111,10 @@
   "mouth": {
    "cx": 749,
    "cy": 612,
-   "hw": 64
+   "hw": 76,
+   "boxHw": 115,
+   "down": 110,
+   "skinY": 24
   },
   "hairParts": [
    {
@@ -183,19 +186,19 @@
   "R": {
    "wave": {
     "piv": [
-     1195.0,
-     725.0
+     1165.0,
+     688.0
     ],
     "box": [
-     1095.0,
-     540.0,
-     1320.0,
-     735.0
+     1085.0,
+     505.0,
+     1302.0,
+     738.0
     ]
    },
    "heartTip": [
-    1180.0,
-    620.0
+    1165.0,
+    615.0
    ]
   }
  },
